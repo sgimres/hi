@@ -1,0 +1,9 @@
+
+[[collection]]
+type = "badge"
+title = "Google AI Essentials"
+# subtitle = "Subtitle" # optional
+link = "https://example.com" # optional
+img = "https://images.credly.com/size/340x340/images/9267a387-1a51-4ebe-8c05-976a5ec4c3d0/image.png"
+# img = "https://example.com/image.png"
+#
