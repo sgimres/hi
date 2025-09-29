@@ -1,0 +1,35 @@
+[[collection]]
+type = "card"
+title = "webApp to Manage Farmers, Corps, Sucibies (Svelte and NodeJs)"
+subtitle = "Agribase WebApp" # optional
+date = "2021-10-12" # optional
+link = "https://example.com" # optional
+# icon = "https://example.com/image.png" # optional
+content = "this app show greate potential bro"
+tags = ["Svelte", "NodeJS", "Pocketbase"] # optional
+featured = false  # optional
+
+# simple card
+[[collection]]
+type = "card_simple"
+title = "Title"
+date = "Date" # optional
+link = "https://example.com" # optional
+icon = "svelte-line.avif" # optional
+content = "Content"
+featured = false  # optional
+
+[[collection]]
+type = "box"
+title = "Title"
+subtitle = "Subtitle" # optional
+link = "https://example.com" # optional
+img = "https://example.com/image.png" # optional
+
+[[collection]]
+type = "art_simple"
+title = "Google Advanced Data Analylics"
+# subtitle = "Subtitle" # optional
+link = "https://example.com" # optional
+img = "https://images.credly.com/size/340x340/images/9267a387-1a51-4ebe-8c05-976a5ec4c3d0/image.png"
+# img = "https://example.com/image.png"
