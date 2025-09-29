@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://sgimres.github.io/hi/</loc>
+    </url>
+    <url>
+        <loc>https://sgimres.github.io/hi/about/</loc>
+    </url>
+    <url>
+        <loc>https://sgimres.github.io/hi/categories/</loc>
+    </url>
+    <url>
+        <loc>https://sgimres.github.io/hi/posts/</loc>
+    </url>
+    <url>
+        <loc>https://sgimres.github.io/hi/posts/first/</loc>
+        <lastmod>2022-10-01</lastmod>
+    </url>
+    <url>
+        <loc>https://sgimres.github.io/hi/tags/</loc>
+    </url>
+</urlset>
